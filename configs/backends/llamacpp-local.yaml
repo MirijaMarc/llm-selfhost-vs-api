@@ -1,0 +1,14 @@
+# Où envoyer les requêtes
+name: llamacpp-local            # nom court, utilisé dans les résultats
+base_url: http://localhost:8080/v1
+model: local                    # llama-server ignore ce champ, une API l'exige
+
+# Infos descriptives : enregistrées avec chaque mesure
+engine: llama.cpp
+model_file: Qwen2.5-0.5B-Instruct-Q4_K_M.gguf
+quantization: Q4_K_M
+threads: 4
+
+# Pour une API payante seulement : le NOM de la variable d'environnement
+# qui contient la clé (jamais la clé elle-même dans ce fichier)
+# api_key_env: OPENAI_API_KEY

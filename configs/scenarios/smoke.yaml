@@ -1,0 +1,7 @@
+# Test rapide : vérifier que tout fonctionne (≈ 1 minute)
+name: smoke
+prompt: "Explique en 5 phrases ce qu'est un KV cache."
+max_tokens: 64
+warmup_requests: 1
+rounds: 1
+concurrency_levels: [1, 2]

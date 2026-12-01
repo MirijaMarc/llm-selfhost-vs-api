@@ -4,5 +4,5 @@ __pycache__/
 .env
 models/
 *.gguf
-results/raw/*.parquet
+results/raw/*.jsonl
 *.egg-info/

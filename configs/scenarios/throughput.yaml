@@ -1,0 +1,7 @@
+# Le vrai test : comment la machine tient quand la charge monte
+name: throughput
+prompt: "Explique en 5 phrases ce qu'est un KV cache."
+max_tokens: 256
+warmup_requests: 1
+rounds: 3                       # chaque niveau est répété 3 fois
+concurrency_levels: [1, 4, 16]  # on ajoutera 64 sur GPU
